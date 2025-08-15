@@ -1,2 +1,8 @@
-# calculator
-Java Simple Calculator — A basic command-line calculator that performs addition, subtraction, multiplication, and division. Designed for beginners learning Java basics like Scanner, switch-case, and user input handling.
+# Java Simple Calculator
+A basic calculator that performs addition, subtraction, multiplication, and division.
+
+## How to run
+```bash
+javac Calculator.java
+java Calculator
+```
